@@ -1,0 +1,7 @@
+{
+  "name": "MoodLens",
+  "description": "An application that uses the device's camera to analyze facial expressions in real-time and provides AI-powered empathetic suggestions to improve communication.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
